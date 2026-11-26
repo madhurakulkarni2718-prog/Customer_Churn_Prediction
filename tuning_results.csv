@@ -1,0 +1,4 @@
+Model,Best Parameters,Best CV F1 Score
+Logistic Regression,{'classifier__C': 10},0.4532325924715934
+Decision Tree,"{'classifier__criterion': 'entropy', 'classifier__max_depth': 10, 'classifier__min_samples_leaf': 4, 'classifier__min_samples_split': 2}",0.40573586777884935
+Random Forest,"{'classifier__max_depth': None, 'classifier__max_features': 'sqrt', 'classifier__min_samples_leaf': 1, 'classifier__n_estimators': 100}",0.36654362131383567
