@@ -1,4 +1,4 @@
-﻿_and_CustomerID,Gender,SeniorCitizen,Partner,Dependents,TenureMonths,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,ContractType,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,SupportCallsLast90Days,ComplaintRaised,AvgMonthlyDataUsageGB,AvgMonthlyCalls,SatisfactionScore,DaysSinceLastContact,Churn
+﻿CustomerID,Gender,SeniorCitizen,Partner,Dependents,TenureMonths,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,ContractType,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,SupportCallsLast90Days,ComplaintRaised,AvgMonthlyDataUsageGB,AvgMonthlyCalls,SatisfactionScore,DaysSinceLastContact,Churn
 CUST000001,Male,1,Yes,No,4,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,94.35,351.35,1,No,105.3,121,5,25,No
 CUST000002,Male,1,Yes,Yes,35,Yes,Yes,DSL,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Electronic check,92.29,3262,0,Yes,23,115,2,4,No
 CUST000003,Female,0,No,No,51,Yes,No,DSL,No,No,No,Yes,No,Yes,Two year,No,Electronic check,82.09,4197.33,0,No,53.6,156,2,26,No
