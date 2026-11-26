@@ -1,0 +1,4 @@
+Dataset,Total_Rows,Churn_Percentage
+Original,8000,0.0
+Training,6400,0.0
+Testing,1600,0.0
